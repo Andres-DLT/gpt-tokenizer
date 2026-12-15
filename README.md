@@ -78,4 +78,4 @@ GPT-4 y GPT-4o, y hay una demo web.
 
 ## Licencia
 
-[MIT](LICENSE). Incluye el aviso de licencia de minbpe.
+MIT © 2026 Andres De La Torre F. Consulta [LICENSE](LICENSE). Parte del código viene de [minbpe](https://github.com/karpathy/minbpe); su aviso de licencia está en [NOTICE](NOTICE).

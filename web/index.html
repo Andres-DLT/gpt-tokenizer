@@ -119,6 +119,7 @@
     .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     input[type="range"] { width: 100%; }
   }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 </style>
 </head>
 <body>
@@ -140,6 +141,7 @@
       </div>
       <label class="check"><input type="checkbox" id="show-ids"> mostrar ids</label>
     </div>
+    <label for="input" class="sr-only">Texto a tokenizar</label>
     <textarea id="input" spellcheck="false">La información se convierte en bytes, y los bytes en tokens. ¿Cuántos tokens tiene esta frase? En 2026, 1234567 🚀</textarea>
     <div class="stats">
       <div class="stat"><b id="s-tokens">–</b><span>tokens</span></div>
@@ -160,6 +162,7 @@
       <input type="range" id="vocab" min="256" max="1280" step="16" value="512">
       <button class="btn" id="train" disabled>Entrenar</button>
     </div>
+    <label for="corpus" class="sr-only">Texto de entrenamiento</label>
     <textarea id="corpus" spellcheck="false" style="min-height:140px"></textarea>
     <p class="hint" id="train-info"></p>
     <div class="merges" id="merges"></div>
