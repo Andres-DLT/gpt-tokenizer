@@ -6,6 +6,15 @@ Con los vocabularios oficiales de OpenAI produce **exactamente los mismos ids** 
 
 **Demo en vivo: https://andres-dlt.github.io/gpt-tokenizer/**: el mismo `tokenizer.py` ejecutándose en el navegador con [Pyodide](https://pyodide.org). Puedes entrenar tu propio vocabulario y compararlo con el de GPT-4.
 
+## Prueba guiada
+
+Elige GPT-4 (`cl100k_base`) y escribe `Hello world` sin comillas. Debes obtener **[9906, 1917]**. El segundo token incluye el espacio. Quita ese espacio y compara la segmentación. La paridad se comprueba por vocabulario y texto en [las pruebas](test_tokenizer.py).
+
+```mermaid
+flowchart LR
+  A["Texto UTF-8"] --> B["Bytes"] --> C["Fusiones BPE"] --> D["IDs"] --> E["Decodificación"]
+```
+
 ## Cómo funciona
 
 1. Se empieza con 256 tokens, uno por cada byte posible: cualquier texto en cualquier idioma se puede representar.
