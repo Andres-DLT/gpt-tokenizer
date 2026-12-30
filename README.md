@@ -2,6 +2,8 @@
 
 [Panel del portafolio](https://andres-dlt.github.io/?lang=es) · [Ver ficha de gpt-tokenizer](https://andres-dlt.github.io/?lang=es&q=gpt-tokenizer)
 
+[Código](#guía-del-código) · [Inicio local](#instalación-y-pruebas) · [Uso](#uso) · [Archivos](#archivos)
+
 Tokenizador BPE (*Byte Pair Encoding*) a nivel de bytes, al estilo de GPT, construido desde cero en Python.
 
 Con los vocabularios oficiales de OpenAI produce **exactamente los mismos ids** que `tiktoken` para GPT-2 (`gpt2`), GPT-4 (`cl100k_base`) y GPT-4o (`o200k_base`).
@@ -11,6 +13,10 @@ Con los vocabularios oficiales de OpenAI produce **exactamente los mismos ids** 
 ## Guía del código
 
 El algoritmo BPE se implementa en [`tokenizer.py`](tokenizer.py). Prueba un texto con acentos en [`demo.py`](demo.py) y comprueba que se recupera al decodificarlo. Los casos de regresión están en [`test_tokenizer.py`](test_tokenizer.py) y la interfaz del navegador en [`web/`](web/).
+
+### Comprobación práctica
+
+Si la web muestra un vocabulario antiguo después de cambiar la muestra, vuelve a generar `_site` con [web/build.py](web/build.py) y sirve esa carpeta. Al comparar dos modelos, fija la misma entrada y el mismo vocabulario. Dos secuencias de identificadores distintas pueden reconstruir el mismo texto.
 
 ## Prueba guiada
 
