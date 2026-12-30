@@ -1,6 +1,6 @@
 # gpt-tokenizer
 
-**[Comparar tokenizaciones](https://andres-dlt.github.io/gpt-tokenizer/)** · [Ficha en el portafolio](https://andres-dlt.github.io/?lang=es&q=gpt-tokenizer)
+**[Comparar tokenizaciones](https://andres-dlt.github.io/gpt-tokenizer/)** · [Ficha en el portafolio](https://andres-dlt.github.io/?lang=es&q=gpt-tokenizer) · [English guide](README.en.md)
 
 Escribe una palabra y vuelve a probarla con un espacio delante. El algoritmo parte de bytes y aplica fusiones aprendidas a pares consecutivos. El espacio puede formar parte de una unidad distinta, lo que explica por qué contar palabras no basta para estimar el número de tokens.
 
